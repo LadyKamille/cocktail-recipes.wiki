@@ -10,5 +10,11 @@ Welcome to the cocktail-recipes wiki!
 ## Views
 * The data needs to be paginated for performance.
 
-## Other
+# Frontend Improvements
+## UI
+* Show ingredients with "Show More" or ellipses so that it is clear that they are also being searched on
+* Highlight the words that are matching on a search
+* Check a11y compliance and fix any errors
+
+# Both
 * 100% unit test coverage
