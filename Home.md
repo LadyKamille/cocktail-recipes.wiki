@@ -14,6 +14,7 @@ Welcome to the cocktail-recipes wiki!
 ## UI
 * Show ingredients with "Show More" or ellipses so that it is clear that they are also being searched on
 * Highlight the words that are matching on a search
+* Fix bug where the filters aren't resetting when redirecting back from details page
 * Check a11y compliance and fix any errors
 
 # Both
